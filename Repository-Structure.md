@@ -1,5 +1,5 @@
 judaicalink-ontology/
-`
+```
 │
 ├── jl.ttl                 # Main JudaicaLink Ontology in Turtle
 
@@ -12,7 +12,8 @@ judaicalink-ontology/
 ├── index.html             # GitHub Pages landing page
 
 └── README.md
-`
+```
+
 ## Important Files
 
 jl.ttl
