@@ -1,6 +1,5 @@
 judaicalink-ontology/
 │
-
 ├── jl.ttl                 # Main JudaicaLink Ontology in Turtle
 
 ├── vocabularies/          # Additional controlled vocabularies (SKOS)
