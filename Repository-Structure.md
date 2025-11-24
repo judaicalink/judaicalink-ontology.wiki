@@ -1,4 +1,5 @@
 judaicalink-ontology/
+
 │
 ├── jl.ttl                 # Main JudaicaLink Ontology in Turtle
 
