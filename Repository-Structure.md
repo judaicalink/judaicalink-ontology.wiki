@@ -2,15 +2,10 @@ judaicalink-ontology/
 ```
 │
 ├── jl.ttl                 # Main JudaicaLink Ontology in Turtle
-
 ├── vocabularies/          # Additional controlled vocabularies (SKOS)
-
 ├── examples/              # Usage examples and sample RDF triples
-
 ├── docs/                  # Technical and conceptual documentation
-
 ├── index.html             # GitHub Pages landing page
-
 └── README.md
 ```
 
